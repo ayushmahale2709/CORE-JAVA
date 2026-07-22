@@ -337,5 +337,71 @@
   - Rollback
 - Batch Processing
 
+
+---
+
+# Additional Interview Topics
+
+## Enums
+- Creating Enums
+- Enum Methods
+- Enum Constructors
+
+## Annotations
+- @Override
+- @Deprecated
+- @SuppressWarnings
+- @FunctionalInterface
+
+## Date & Time API
+- LocalDate
+- LocalTime
+- LocalDateTime
+- DateTimeFormatter
+
+## Reflection (Basics)
+- Class
+- Method
+- Field
+- Constructor
+
+---
+
+# Collections Deep Dive
+
+## HashMap Internals
+- Hashing
+- Buckets
+- hashCode()
+- equals()
+- Collision
+- Load Factor
+- Rehashing
+- Treeification
+
+## Comparable vs Comparator
+
+---
+
+# Multithreading Extras
+
+## Atomic Classes
+- AtomicInteger
+
+## Locking
+- ReentrantLock
+
+## CompletableFuture (Basics)
+
+---
+
+# JDBC Extras
+
+## SQL Injection
+
+## PreparedStatement vs Statement
+
+## Connection Pooling (Introduction)
+
 ## Performance
 - Connection Pooling (Introduction)
